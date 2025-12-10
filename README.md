@@ -6,16 +6,16 @@
 
 ###
 
-<h1 align="center">Привет👋 Меня зовут Алексей!</h1>
+<h1 align="center">Привет👋 Меня зовут Алихан!</h1>
 
 ###
 
 <div align="center">
-  <a href="https://www.youtube.com/@tehno.maniak" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
+  <a href="#" target="_blank">
+    <img src="#" height="25" alt="youtube logo"  />
   </a>
-  <a href="https://t.me/tehnomaniak07" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
+  <a href="https://t.me/Isassi1" target="_blank">
+    <img src="#" height="25" alt="telegram logo"  />
   </a>
 </div>
 
@@ -31,13 +31,11 @@
 
 ###
 
-<p align="left">Я начинающий Frontend разработчик. Мой путь в it начался со Школы 21 от Сбера, где я прошел интенсив. После интенсива был промежуток в пару месяцев, где я пробовал себя во многих направлениях, пробовал изучать язык Си, Python, попробовал свои силы в data science, но больше всего меня зацепила Frontend разработка! С мая 2022 года по апрель 2023 я изучал Frontend разработку на курсах Яндекс Практикум. В настоящий момент мое обучение на курсе завершено и я нашел свою первую работу!<br><br>- 🔭 Участвовал в бассейне Школы 21 от Сбера.<br>- 📚 Завершил курсы по веб-разработке Яндекс Практикум!<br>- ⚡ Являюсь старшим студентом на курсе Веб-разработки Яндекс Практикум.</p>
-
+<p align="left">Frontend-разработчик с опытом создания пользовательских интерфейсов для сложных веб-приложений. Мой путь в IT начался со Школы 21 от Сбера, где я прошёл интенсивное обучение и получил основы программирования. После этого я пробовал разные направления — от низкоуровневого программирования на C до Data Science на Python, но нашёл своё призвание во Frontend-разработке.<br><br> С 2022 года углублённо изучал современные технологии на курсах Яндекс Практикума, а затем успешно применил эти знания в коммерческой разработке. Сегодня я фокусируюсь на создании масштабируемых, производительных и доступных интерфейсов с использованием React, TypeScript и современных инструментов.<br><br> - 🚀 Участвовал в интенсивной программе Школы 21 (Сбер)<br> - 🎓 Сертифицированный специалист по веб-разработке (Яндекс Практикум)<br> - 👨‍💻 Имею опыт менторства и код-ревью как старший студент<br> - 🔍 В поиске новых вызовов в проектах со сложной логикой и современным стеком</p>
 ###
 <h3 align="left">📕 Мои статьи</h3>
 
-- [Пишем Telegram-бота для подготовки к собеседованию на Frontend-разработчика](https://proglib.io/p/pishem-telegram-bota-dlya-podgotovki-k-sobesedovaniyu-na-frontend-razrabotchika-2024-05-29)
-- [Пишем Telegram-бота для фильтрации нецензурной лексики в чате](https://proglib.io/p/pishem-telegram-bota-dlya-filtracii-necenzurnoy-leksiki-v-chate-2024-07-15)
+
 
 ###
 
